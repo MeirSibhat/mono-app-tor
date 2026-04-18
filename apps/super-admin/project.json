@@ -1,0 +1,23 @@
+{
+  "name": "super-admin",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "apps/super-admin",
+  "projectType": "application",
+  "tags": ["type:super-admin"],
+  "targets": {
+    "build": {
+      "executor": "@nx/next:build",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/apps/super-admin"
+      }
+    },
+    "serve": {
+      "executor": "@nx/next:serve",
+      "options": {
+        "dev": true,
+        "port": 3003
+      }
+    }
+  }
+}

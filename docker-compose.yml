@@ -1,0 +1,25 @@
+version: "3.9"
+
+services:
+  mongo:
+    image: mongo:latest
+    container_name: tor-mongo
+    ports:
+      - "27017:27017"
+    volumes:
+      - ./mongo-data:/data/db  # כאן נשמר כל הדאטה שלך
+    environment:
+      MONGO_INITDB_DATABASE: tor-db
+
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile  # צריך להיות קיים בפרויקט שלך
+    container_name: tor-backend
+    ports:
+      - "3001:3001"
+    env_file:
+      - .env.local
+    depends_on:
+      - mongo
+    command: npx ts-node --transpile-only -O '{"module":"commonjs"}' apps/backend/src/main.ts

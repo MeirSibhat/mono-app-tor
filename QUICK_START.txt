@@ -1,0 +1,83 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║                    🚀 TOR MONOREPO - QUICK START 🚀                        ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+✅ PROJECT CREATED SUCCESSFULLY!
+
+📁 DIRECTORY STRUCTURE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+tor/
+├── apps/
+│   ├── web              (Next.js - Port 3000) 🌐
+│   ├── backend          (Express - Port 3001) ⚙️
+│   ├── admin            (Next.js - Port 3002) 👨‍💼
+│   ├── super-admin       (Next.js - Port 3003) 👑
+│   └── public           (Next.js - Port 3004) 🌍
+├── libs/
+│   └── shared           (Shared utilities & types) 📚
+├── nx.json              (Nx configuration)
+├── package.json         (All dependencies)
+├── tsconfig.base.json   (TypeScript config)
+└── README.md            (Full documentation)
+
+
+🎯 QUICK COMMANDS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. START ALL APPLICATIONS (RECOMMENDED)
+   ➜ npm run start:all
+
+2. START INDIVIDUAL APPS
+   ➜ npm run start:web           (Main web app)
+   ➜ npm run start:backend       (API server)
+   ➜ npm run start:admin         (Admin dashboard)
+   ➜ npm run start:super-admin   (Super admin panel)
+   ➜ npm run start:public        (Public pages)
+
+3. BUILD APPLICATIONS
+   ➜ npm run build:all           (Build all apps)
+   ➜ npm run build:web           (Build individual)
+
+4. OTHER COMMANDS
+   ➜ npm run lint                (Run linting)
+   ➜ npm run test                (Run tests)
+   ➜ npm run dep-graph           (View dependencies)
+
+
+🌐 ACCESS URLS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Web App:         http://localhost:3000
+Backend API:     http://localhost:3001 (/api/health for health check)
+Admin:           http://localhost:3002
+Super Admin:     http://localhost:3003
+Public:          http://localhost:3004
+
+
+📚 TECHNOLOGY STACK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✓ Nx (Monorepo)
+✓ Next.js 16
+✓ React 19
+✓ Express.js
+✓ TypeScript
+✓ Tailwind CSS
+✓ ESLint
+✓ Jest
+
+
+📖 DOCUMENTATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+- README.md     - Full project documentation
+- SETUP.md      - Detailed setup guide
+- QUICK_START   - This file!
+
+
+🚀 GET STARTED IN 3 STEPS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1. npm install
+2. npm run start:all
+3. Open http://localhost:3000
+
+
+🎉 Ready to develop! Happy coding! 🎉
+
